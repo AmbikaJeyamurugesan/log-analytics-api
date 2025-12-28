@@ -1,0 +1,5 @@
+2025-01-01 10:00:00 INFO User logged in
+2025-01-01 10:01:12 ERROR Database connection failed
+2025-01-01 10:02:45 INFO File uploaded
+2025-01-01 10:05:30 WARN Disk space low
+2025-01-01 10:06:10 INFO User logged out
